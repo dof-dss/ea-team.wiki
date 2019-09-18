@@ -1,7 +1,7 @@
 # DSS Enterprise Architecture Team
 
 ## What do we do?
-The team enables the delivery of digital services that enable the transformation of the business of Government.
+The team facilitates the delivery of digital services that enable the transformation of the business of Government.
 
 ## How do we do it?
 
