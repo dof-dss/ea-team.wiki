@@ -1,4 +1,4 @@
-# Digital Share Services Enterprise Architecture Team
+# DSS Enterprise Architecture Team
 
 ## What do we do?
 
